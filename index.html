@@ -2,23 +2,117 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Joshua Musyoki | Data Analytics & Business Intelligence</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joshua Musyoki | Data Analyst & BI</title>
 
 <style>
-* {
-    box-sizing: border-box;
-}
-
+* { box-sizing: border-box; }
 body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #f8fafc;
-    color: #1e293b;
-    line-height: 1.6;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #1e293b;
+  background: #f8fafc;
+  line-height: 1.6;
 }
-
 header {
-    background: white;
-    padding: 20px 8%;
+  background: white;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.logo { color: #1d4ed8; font-size: 22px; font-weight: bold; }
+nav a { color: #334155; margin-right: 15px; text-decoration: none; }
+.hero { background: #eff6ff; padding: 90px 8%; }
+.hero h1 { font-size: 42px; color: #0f172a; }
+.hero h2 { color: #2563eb; }
+section { padding: 60px 8%; }
+h2 { color: #0f172a; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+.card h3 { color: #1d4ed8; }
+footer {
+  background: #0f172a;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+</style>
+</head>
+
+<body>
+<header>
+  <div class="logo">Joshua Musyoki</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Hello, I'm Joshua Musyoki</h1>
+  <h2>Data Analyst | Business Intelligence</h2>
+  <p>Transforming data into meaningful business insights.</p>
+  <p>Excel • SQL Server • Power BI • Banking Analytics</p>
+</div>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a Data Analyst and Business Intelligence professional
+    with a background in banking and financial services.
+    I specialize in data analysis, visualization,
+    KPI monitoring and performance reporting.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Technical Skills</h2>
+  <div class="grid">
+    <div class="card"><h3>Excel</h3><p>Dashboards, PivotTables and data analysis.</p></div>
+    <div class="card"><h3>SQL Server</h3><p>Queries, joins, CTEs and window functions.</p></div>
+    <div class="card"><h3>Power BI</h3><p>DAX, data modeling and interactive reports.</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Featured Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Excel Sales Dashboard</h3>
+      <p>Interactive sales analysis and KPI reporting.</p>
+    </div>
+    <div class="card">
+      <h3>SQL Server Sales Analysis</h3>
+      <p>Data querying, aggregation and business insights.</p>
+    </div>
+    <div class="card">
+      <h3>Banking Sales Performance Dashboard</h3>
+      <p>Power BI analysis across 200 branches and 10 regions.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Nairobi, Kenya</p>
+  <p><a href="https://github.com/Joshua-BI-Analyst">View My GitHub Profile</a></p>
+</section>
+
+<footer>
+  © 2026 Joshua Musyoki | Data Analytics & Business Intelligence
+</footer>
+</body>
+</html>
