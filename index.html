@@ -317,5 +317,35 @@ footer {
 }
 
 </style>
+      <style>
+/* Prevent dashboard screenshots from overflowing */
+#apexDashboardModal {
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+#apexDashboardModal .apex-modal-content {
+    width: 95%;
+    max-width: 1000px;
+    box-sizing: border-box;
+}
+
+#apexDashboardModal img {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    object-fit: contain;
+    margin: 15px auto 25px !important;
+}
+
+/* Make screenshots fit smaller screens */
+@media (max-width: 768px) {
+    #apexDashboardModal .apex-modal-content {
+        width: 100%;
+        padding: 15px;
+    }
+}
+</style>
 </body>
 </html>
