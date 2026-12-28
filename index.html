@@ -57,6 +57,46 @@ footer {
      style="width: 180px; height: 180px;
             object-fit: cover; border-radius: 50%;">
   <div class="logo">
+    <div id="datetime" style="
+    position: fixed;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+    text-align: center;
+    font-size: 13px;
+    color: #555;
+    padding: 8px 15px;
+    border-radius: 6px;
+"></div>
+
+<script>
+function updateDateTime() {
+    const now = new Date();
+
+    const date = now.toLocaleDateString('en-KE', {
+        weekday: 'long',
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric',
+        timeZone: 'Africa/Nairobi'
+    });
+
+    const time = now.toLocaleTimeString('en-KE', {
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: true,
+        timeZone: 'Africa/Nairobi'
+    });
+
+    document.getElementById('datetime').innerHTML =
+        `${date}<br><strong style="color:#007bff;font-size:17px;">${time} EAT</strong>`;
+}
+
+updateDateTime();
+setInterval(updateDateTime, 1000);
+</script>
     <div>JOSHUA MUSYOKI KYUMWA</div>
 
     <div id="kenyaClock">
